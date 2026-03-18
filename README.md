@@ -12,8 +12,8 @@ To take a thought, write it in syntax, and watch it become a physical action—i
 ### 🧠 Chapter II: The Existential Tech Stack
 Nietzsche wrote that when you gaze long into the abyss, the abyss gazes also into you. I have found the same is true for debugging legacy code. Here are the tools I use to navigate the underground and rebel against the absurd:
 
-* **The Lexicons of Logic:** `[Insert your languages, e.g., Python, C++, TypeScript]`
-* **The Architecture of the Void:** `[Insert frameworks/tools, e.g., Docker, React, Node.js]`
+* **The Lexicons of Logic:**  `Python, C++, Go, Typescript`
+* **The Architecture of the Void:** `Docker, React, Node.js, GCP`
 * **The Canvas of Creation:** AI Agent Development, System Architecture, and pushing the boundaries of what machines can comprehend.
 
 ### 🖋️ Chapter III: Notes from Underground
@@ -24,8 +24,8 @@ Whether I am architecting a new AI system or wrestling with a bug that feels lik
 ### 📬 Epilogue: Enter the Castle
 If you wish to discuss the duality of man and machine, the absurd beauty of a perfectly optimized algorithm, or simply want to collaborate on a project that pushes the boundaries of reality, the doors to this castle are open.
 
-- 📧 **Send a missive:** sm6266@zebra.com
-- 💼 **Connect with me:** `[Insert your LinkedIn/Twitter link]`
+- 📧 **Send a missive:** 
+- 💼 **Connect with me:** 
 - ☕ **Currently pondering:** How the age of advanced AI will shift the paradigm of software engineering in the next decade.
 
 *"To create today is to create dangerously."* Let's build something meaningful in the void.
